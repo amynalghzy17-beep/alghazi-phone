@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سلة المشتريات | متجر الغزي فون - AL GHAZI PHONE</title>
+
+  <!-- SEO & Search Engine Optimization (البحث باسم متجر الغزي فون) -->
+  <meta name="description" content="متجر الغزي فون (AL GHAZI PHONE) هو وجهتك الأولى لشراء أحدث الهواتف الذكية الأصلية (آيفون، سامسونج، شاومي)، السماعات، والساعات الذكية بضمان معتمد وأفضل الأسعار.">
+  <meta name="keywords" content="متجر الغزي فون, الغزي فون, متجر الغزي, الغزي للهواتف, AL GHAZI PHONE, alghazi phone, alghaziphone, متجر جوالات, هواتف ذكية, ايفون 16, سامسونج s25 ultra">
+  <meta name="author" content="متجر الغزي فون">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / WhatsApp & Social Previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="سلة المشتريات | متجر الغزي فون - AL GHAZI PHONE">
+  <meta property="og:description" content="متجر الغزي فون - أفضل متجر إلكتروني للهواتف الذكية والإلكترونيات الأصلية مع شحن سريع وضمان شامل.">
+  <meta property="og:site_name" content="متجر الغزي فون - AL GHAZI PHONE">
+  <meta property="og:image" content="assets/images/logo.svg">
+
+  <!-- Mobile Web App & PWA -->
+  <meta name="theme-color" content="#00E5FF">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="الغزي فون">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="apple-touch-icon" href="assets/images/logo.svg">
+
+  <!-- Schema.org JSON-LD for Search Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ElectronicsStore",
+    "name": "متجر الغزي فون",
+    "alternateName": ["الغزي فون", "AL GHAZI PHONE", "متجر الغزي"],
+    "description": "متجر الغزي فون - أفضل متجر إلكتروني للهواتف الذكية والأجهزة الأصلية.",
+    "telephone": "+966501234567",
+    "priceRange": "$$"
+  }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/store-data.js"></script>
+</head>
+<body dir="rtl">
+
+<!-- Top Bar -->
+<div class="top-bar">
+  <div class="container top-bar-inner">
+    <div class="top-bar-left">
+      <span>🚚 متجر الغزي فون | شحن مجاني وسريع للطلبات فوق 250$ في جميع المدن!</span>
+    </div>
+    <div class="top-bar-right">
+      <span>خدمة العملاء: +966 50 123 4567</span>
+      <a href="order-tracking.html">تتبع شحنتك</a>
+      <button onclick="setLang(getLang() === 'ar' ? 'en' : 'ar')" class="lang-switch">
+        🌐 <span>العربية / English</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="main-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo-link">
+      <img src="assets/images/logo.svg" alt="متجر الغزي فون - AL GHAZI PHONE" class="logo-img">
+    </a>
+
+    <div class="header-search">
+      <form action="products.html" method="GET">
+        <input type="text" name="q" class="search-input" placeholder="ابحث في متجر الغزي فون عن هاتف، ماركة، أو إكسسوار...">
+        <button type="submit" class="search-btn">
+          <span>🔍</span>
+          <span>بحث</span>
+        </button>
+      </form>
+    </div>
+
+    <div class="header-actions">
+      <a href="admin.html" class="action-btn" title="لوحة التحكم (مدير / موظف)">
+        <span>⚙️</span>
+        <span>الإدارة</span>
+      </a>
+      <a href="cart.html" class="action-btn cart-btn">
+        <span>🛒</span>
+        <span>السلة</span>
+        <span class="badge-count" id="cartBadgeCount" style="display:none;">0</span>
+      </a>
+      <button class="mobile-toggle">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- Navigation Menu -->
+<nav class="nav-bar">
+  <div class="container">
+    <ul class="nav-menu">
+      <li class="nav-item "><a href="index.html">🏠 الرئيسية</a></li>
+      <li class="nav-item "><a href="products.html">📱 جميع المنتجات</a></li>
+      <li class="nav-item"><a href="products.html?cat=phones">📲 الهواتف الذكية</a></li>
+      <li class="nav-item"><a href="products.html?cat=headphones">🎧 السماعات والصوتيات</a></li>
+      <li class="nav-item"><a href="products.html?cat=accessories">⚡ الإكسسوارات والشواحن</a></li>
+      <li class="nav-item"><a href="products.html?cat=smartwatches">⌚ الساعات الذكية</a></li>
+      <li class="nav-item "><a href="about.html">ℹ️ من نحن</a></li>
+      <li class="nav-item "><a href="contact.html">💬 اتصل بنا</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="main-content">
+  <div class="container" style="padding-top:15px;">
+    
+        <div style="margin-bottom:14px;">
+          <button onclick="history.length > 1 ? history.back() : window.location.href='index.html'" class="btn-back">
+            <span>⬅️</span> <span>رجوع</span>
+          </button>
+        </div>
+        
+
+<div class="section-header" style="margin-top:5px;">
+  <h1 class="section-title">🛒 سلة المشتريات</h1>
+  <button onclick="Cart.clear(); renderCart();" class="btn-remove">🗑️ تفريغ السلة</button>
+</div>
+
+<div id="cartView"></div>
+
+<script>
+let appliedDiscount = 0;
+
+function renderCart() {
+  const { items, subtotal } = Cart.getItemsDetails();
+  const container = document.getElementById('cartView');
+
+  if (items.length === 0) {
+    container.innerHTML = `
+      <div style="background:var(--bg-card); border:1px solid var(--border-color); border-radius:14px; padding:80px 20px; text-align:center; margin:30px 0;">
+        <div style="font-size:4rem; margin-bottom:15px;">🛍️</div>
+        <h2>سلة التسوق فارغة حالياً!</h2>
+        <p style="color:var(--text-muted); margin: 10px 0 25px;">تصفح أحدث الهواتف الذكية والإكسسوارات وأضفها لسلتك الآن</p>
+        <a href="products.html" class="btn-primary" style="display:inline-flex; width:auto; padding:12px 28px;">📱 تسوق الآن</a>
+      </div>
+    `;
+    return;
+  }
+
+  const shipping = subtotal >= 250 ? 0 : 15;
+  const total = Math.max(0, (subtotal - appliedDiscount) + shipping);
+
+  const rows = items.map(item => `
+    <tr>
+      <td>
+        <div class="cart-item-info">
+          <img src="assets/images/products/${item.product.main_image}" class="cart-item-img">
+          <div>
+            <div style="font-size:0.75rem; color:var(--primary); font-weight:700;">${item.product.brand}</div>
+            <a href="product-details.html?id=${item.product.id}" style="font-weight:700;">${getLang() === 'ar' ? item.product.name_ar : item.product.name_en}</a>
+          </div>
+        </div>
+      </td>
+      <td style="font-weight:700;">$${item.unit_price.toFixed(2)}</td>
+      <td>
+        <input type="number" value="${item.quantity}" min="1" max="${item.product.stock}" 
+               onchange="Cart.update(${item.product.id}, this.value); renderCart();"
+               class="form-control" style="width:70px; text-align:center; padding:6px;">
+      </td>
+      <td style="font-weight:800; color:var(--primary);">$${item.line_total.toFixed(2)}</td>
+      <td>
+        <button onclick="Cart.remove(${item.product.id}); renderCart();" class="btn-remove">✕</button>
+      </td>
+    </tr>
+  `).join('');
+
+  container.innerHTML = `
+    <div class="cart-layout">
+      <div class="cart-table-card">
+        <table class="cart-table">
+          <thead>
+            <tr><th>المنتج</th><th>السعر</th><th>الكمية</th><th>المجموع</th><th></th></tr>
+          </thead>
+          <tbody>${rows}</tbody>
+        </table>
+        <div style="margin-top:20px; display:flex; justify-content:space-between;">
+          <a href="products.html" style="color:var(--text-muted); font-size:0.9rem;">&larr; متابعة التسوق</a>
+        </div>
+      </div>
+
+      <div class="summary-card">
+        <h3 style="font-size:1.25rem; font-weight:800; border-bottom:1px solid var(--border-color); padding-bottom:12px; margin-bottom:20px;">ملخص الطلب</h3>
+        <div class="summary-row"><span>المجموع الفرعي:</span> <strong>$${subtotal.toFixed(2)}</strong></div>
+        ${appliedDiscount > 0 ? `<div class="summary-row" style="color:var(--success);"><span>الخصم:</span> <strong>-$${appliedDiscount.toFixed(2)}</strong></div>` : ''}
+        <div class="summary-row"><span>الشحن:</span> <strong>${shipping === 0 ? '<span style="color:var(--success);">مجاني</span>' : '$15.00'}</strong></div>
+        
+        <div style="margin:20px 0; border-top:1px solid rgba(255,255,255,0.06); padding-top:16px;">
+          <label style="font-size:0.85rem; font-weight:700; color:var(--text-muted); display:block; margin-bottom:6px;">هل لديك كود خصم؟</label>
+          <div style="display:flex; gap:8px;">
+            <input type="text" id="couponCode" placeholder="GHAZI10" class="coupon-input">
+            <button onclick="applyCoupon(${subtotal})" class="btn-sm btn-secondary-sm">تطبيق</button>
+          </div>
+          <small style="color:var(--text-dim); display:block; margin-top:4px;">جرب كود: GHAZI10 (خصم 10%) أو WELCOME20</small>
+        </div>
+
+        <div class="summary-row total">
+          <span>المجموع الإجمالي:</span>
+          <span style="color:var(--primary);">$${total.toFixed(2)}</span>
+        </div>
+
+        <a href="checkout.html" class="btn-primary" style="margin-top:24px; padding:14px; text-decoration:none;">
+          💳 المتابعة لإتمام الطلب
+        </a>
+      </div>
+    </div>
+  `;
+}
+
+function applyCoupon(subtotal) {
+  const code = document.getElementById('couponCode').value.trim().toUpperCase();
+  if (code === 'GHAZI10') {
+    appliedDiscount = subtotal * 0.10;
+    showToast('تم تطبيق كود الخصم (10%) بنجاح!', 'success');
+  } else if (code === 'WELCOME20') {
+    appliedDiscount = subtotal * 0.20;
+    showToast('تم تطبيق كود الخصم (20%) بنجاح!', 'success');
+  } else {
+    showToast('كود الخصم غير صالح أو منتهي الصلاحية!', 'danger');
+  }
+  renderCart();
+}
+
+document.addEventListener('DOMContentLoaded', renderCart);
+</script>
+  </div>
+</main>
+
+<!-- Mobile Bottom Navigation Bar (App Experience on phones) -->
+<nav class="mobile-bottom-nav">
+  <div class="mobile-bottom-nav-inner">
+    <a href="index.html" class="mobile-nav-link">
+      <span class="nav-icon">🏠</span>
+      <span>الرئيسية</span>
+    </a>
+    <a href="products.html" class="mobile-nav-link">
+      <span class="nav-icon">📱</span>
+      <span>المنتجات</span>
+    </a>
+    <a href="cart.html" class="mobile-nav-link">
+      <span class="nav-icon">🛒</span>
+      <span>السلة</span>
+      <span class="badge-count" id="cartBadgeMobile" style="display:none;">0</span>
+    </a>
+    <a href="order-tracking.html" class="mobile-nav-link">
+      <span class="nav-icon">📦</span>
+      <span>تتبع الطلب</span>
+    </a>
+    <a href="admin.html" class="mobile-nav-link" style="color:var(--primary);">
+      <span class="nav-icon">⚙️</span>
+      <span>الإدارة</span>
+    </a>
+  </div>
+</nav>
+
+<footer class="main-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="assets/images/logo.svg" alt="متجر الغزي فون" style="height: 42px; margin-bottom: 16px;">
+        <p>متجر الغزي فون (AL GHAZI PHONE) هو وجهتك الرائدة في عالم الهواتف الذكية والإلكترونيات الأصلية 100%. نحرص على تقديم أفضل المنتجات بأفضل الأسعار مع خدمات ما بعد البيع المتميزة والضمان الشامل.</p>
+        <div style="margin-top: 16px; display: flex; gap: 12px; font-size: 1.25rem;">
+          <span>𝕏</span> <span>📸</span> <span>🎵</span> <span>👻</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>روابط سريعة</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="products.html">جميع المنتجات</a></li>
+          <li><a href="products.html?cat=phones">الهواتف الذكية</a></li>
+          <li><a href="products.html?cat=headphones">السماعات</a></li>
+          <li><a href="products.html?cat=accessories">الإكسسوارات</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>خدمة العملاء والضمان</h4>
+        <ul class="footer-links">
+          <li><a href="order-tracking.html">تتبع شحنتك</a></li>
+          <li><a href="about.html#warranty">الضمان والصيانة</a></li>
+          <li><a href="about.html#returns">سياسة الاستبدال والاسترجاع</a></li>
+          <li><a href="admin.html">لوحة تحكم المدير والموظف</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>النشرة البريدية والتواصل</h4>
+        <p>اشترك للحصول على أحدث العروض والخصومات الحصرية.</p>
+        <div style="margin-top: 14px; display: flex; gap: 8px;">
+          <input type="email" placeholder="بريدك الإلكتروني..." style="flex:1; background:var(--bg-surface); border:1px solid var(--border-color); border-radius:var(--radius-sm); padding:10px 14px; color:#fff;">
+          <button onclick="showToast('شكراً لاشتراكك في النشرة!', 'success')" class="btn-primary" style="width:auto; padding:10px 18px; font-size:0.875rem;">اشتراك</button>
+        </div>
+        <div style="margin-top: 18px; font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
+          <div>📍 الجمهورية اليمنية: صنعاء - عدن - حضرموت (توصيل لكافة المحافظات)</div>
+          <div>📞 +967 770 123 456 / +966 50 123 4567</div>
+          <div>✉️ support@alghazi.com</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>جميع الحقوق محفوظة © متجر الغزي فون - AL GHAZI PHONE 2026</div>
+      <div style="display:flex; align-items:center; gap:12px;">
+        <span>🔒 دفع آمن ومحمي:</span>
+        <span style="background:var(--bg-surface); padding:3px 8px; border-radius:4px;">MADA</span>
+        <span style="background:var(--bg-surface); padding:3px 8px; border-radius:4px;">VISA</span>
+        <span style="background:var(--bg-surface); padding:3px 8px; border-radius:4px;">Apple Pay</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/966501234567" class="floating-whatsapp" target="_blank" title="WhatsApp Support">💬</a>
+<script src="assets/js/main.js"></script>
+<script>
+// Sync mobile cart badge
+document.addEventListener('DOMContentLoaded', () => {
+  const mb = document.getElementById('cartBadgeMobile');
+  if (mb) {
+    const c = Cart.getCount();
+    mb.textContent = c;
+    mb.style.display = c > 0 ? 'flex' : 'none';
+  }
+});
+</script>
+</body>
+</html>

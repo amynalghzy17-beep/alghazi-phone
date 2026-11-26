@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <linearGradient id="deviceGrad_oneplus-12.svg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444"/>
+      <stop offset="100%" stop-color="#7F1D1D"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#141E33"/>
+      <stop offset="100%" stop-color="#0B132B"/>
+    </linearGradient>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0B132B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="500" height="500" fill="#0C1427" rx="16"/>
+  <circle cx="250" cy="240" r="180" fill="url(#bgGlow)"/>
+
+  <!-- Category Specific Illustration -->
+
+  <!-- Smartphone Vector -->
+  <g transform="translate(145, 60)" filter="url(#shadow)">
+    <!-- Phone Outer Shell -->
+    <rect x="0" y="0" width="210" height="380" rx="36" fill="url(#deviceGrad_oneplus-12.svg)" stroke="#3A4D6B" stroke-width="2.5"/>
+    <!-- Phone Bezel / Glass -->
+    <rect x="8" y="8" width="194" height="364" rx="30" fill="#050811"/>
+    <!-- Active Screen -->
+    <rect x="14" y="14" width="182" height="352" rx="26" fill="url(#screenGrad)"/>
+    
+    <!-- Dynamic Island / Punch hole -->
+    <rect x="76" y="24" width="58" height="15" rx="7.5" fill="#000000"/>
+    <circle cx="88" cy="31.5" r="3.5" fill="#00E5FF"/>
+    
+    <!-- Modern Wallpaper Visuals -->
+    <circle cx="105" cy="180" r="55" fill="none" stroke="#EF4444" stroke-width="3" stroke-dasharray="8 4"/>
+    <circle cx="105" cy="180" r="35" fill="#EF4444" fill-opacity="0.2"/>
+    <path d="M 40 270 Q 105 190 170 270" fill="none" stroke="url(#deviceGrad_oneplus-12.svg)" stroke-width="4" stroke-linecap="round"/>
+    
+    <!-- Bottom Home Bar -->
+    <line x1="75" y1="352" x2="135" y2="352" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round"/>
+    
+    <!-- Screen Branding -->
+    <text x="105" y="140" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="14" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">ONEPLUS</text>
+    <text x="105" y="225" font-family="'Segoe UI', sans-serif" font-weight="600" font-size="12" fill="#EF4444" text-anchor="middle">5G ULTRA</text>
+  </g>
+
+  <!-- Brand & Model Tag -->
+  <g transform="translate(250, 465)">
+    <text x="0" y="0" font-family="'Segoe UI', 'Tajawal', Cairo, sans-serif" font-weight="700" font-size="14" fill="#A0AEC0" text-anchor="middle">
+      OnePlus — OnePlus 12
+    </text>
+  </g>
+</svg>

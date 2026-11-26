@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إتمام الطلب | متجر الغزي فون - AL GHAZI PHONE</title>
+
+  <!-- SEO & Search Engine Optimization (البحث باسم متجر الغزي فون) -->
+  <meta name="description" content="متجر الغزي فون (AL GHAZI PHONE) هو وجهتك الأولى لشراء أحدث الهواتف الذكية الأصلية (آيفون، سامسونج، شاومي)، السماعات، والساعات الذكية بضمان معتمد وأفضل الأسعار.">
+  <meta name="keywords" content="متجر الغزي فون, الغزي فون, متجر الغزي, الغزي للهواتف, AL GHAZI PHONE, alghazi phone, alghaziphone, متجر جوالات, هواتف ذكية, ايفون 16, سامسونج s25 ultra">
+  <meta name="author" content="متجر الغزي فون">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / WhatsApp & Social Previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="إتمام الطلب | متجر الغزي فون - AL GHAZI PHONE">
+  <meta property="og:description" content="متجر الغزي فون - أفضل متجر إلكتروني للهواتف الذكية والإلكترونيات الأصلية مع شحن سريع وضمان شامل.">
+  <meta property="og:site_name" content="متجر الغزي فون - AL GHAZI PHONE">
+  <meta property="og:image" content="assets/images/logo.svg">
+
+  <!-- Mobile Web App & PWA -->
+  <meta name="theme-color" content="#00E5FF">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="الغزي فون">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="apple-touch-icon" href="assets/images/logo.svg">
+
+  <!-- Schema.org JSON-LD for Search Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ElectronicsStore",
+    "name": "متجر الغزي فون",
+    "alternateName": ["الغزي فون", "AL GHAZI PHONE", "متجر الغزي"],
+    "description": "متجر الغزي فون - أفضل متجر إلكتروني للهواتف الذكية والأجهزة الأصلية.",
+    "telephone": "+966501234567",
+    "priceRange": "$$"
+  }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/store-data.js"></script>
+</head>
+<body dir="rtl">
+
+<!-- Top Bar -->
+<div class="top-bar">
+  <div class="container top-bar-inner">
+    <div class="top-bar-left">
+      <span>🚚 متجر الغزي فون | شحن مجاني وسريع للطلبات فوق 250$ في جميع المدن!</span>
+    </div>
+    <div class="top-bar-right">
+      <span>خدمة العملاء: +966 50 123 4567</span>
+      <a href="order-tracking.html">تتبع شحنتك</a>
+      <button onclick="setLang(getLang() === 'ar' ? 'en' : 'ar')" class="lang-switch">
+        🌐 <span>العربية / English</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="main-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo-link">
+      <img src="assets/images/logo.svg" alt="متجر الغزي فون - AL GHAZI PHONE" class="logo-img">
+    </a>
+
+    <div class="header-search">
+      <form action="products.html" method="GET">
+        <input type="text" name="q" class="search-input" placeholder="ابحث في متجر الغزي فون عن هاتف، ماركة، أو إكسسوار...">
+        <button type="submit" class="search-btn">
+          <span>🔍</span>
+          <span>بحث</span>
+        </button>
+      </form>
+    </div>
+
+    <div class="header-actions">
+      <a href="admin.html" class="action-btn" title="لوحة التحكم (مدير / موظف)">
+        <span>⚙️</span>
+        <span>الإدارة</span>
+      </a>
+      <a href="cart.html" class="action-btn cart-btn">
+        <span>🛒</span>
+        <span>السلة</span>
+        <span class="badge-count" id="cartBadgeCount" style="display:none;">0</span>
+      </a>
+      <button class="mobile-toggle">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- Navigation Menu -->
+<nav class="nav-bar">
+  <div class="container">
+    <ul class="nav-menu">
+      <li class="nav-item "><a href="index.html">🏠 الرئيسية</a></li>
+      <li class="nav-item "><a href="products.html">📱 جميع المنتجات</a></li>
+      <li class="nav-item"><a href="products.html?cat=phones">📲 الهواتف الذكية</a></li>
+      <li class="nav-item"><a href="products.html?cat=headphones">🎧 السماعات والصوتيات</a></li>
+      <li class="nav-item"><a href="products.html?cat=accessories">⚡ الإكسسوارات والشواحن</a></li>
+      <li class="nav-item"><a href="products.html?cat=smartwatches">⌚ الساعات الذكية</a></li>
+      <li class="nav-item "><a href="about.html">ℹ️ من نحن</a></li>
+      <li class="nav-item "><a href="contact.html">💬 اتصل بنا</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="main-content">
+  <div class="container" style="padding-top:15px;">
+    
+        <div style="margin-bottom:14px;">
+          <button onclick="history.length > 1 ? history.back() : window.location.href='index.html'" class="btn-back">
+            <span>⬅️</span> <span>رجوع</span>
+          </button>
+        </div>
+        
+
+<div class="section-header" style="margin-top:5px;">
+  <h1 class="section-title">💳 إتمام الطلب والدفع</h1>
+</div>
+
+<form id="checkoutForm" onsubmit="handlePlaceOrder(event)">
+  <div class="cart-layout">
+    <div class="cart-table-card">
+      <h3 style="font-size:1.2rem; font-weight:800; border-bottom:1px solid var(--border-color); padding-bottom:12px; margin-bottom:20px;">
+        👤 بيانات العميل والتوصيل
+      </h3>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+        <div class="form-group">
+          <label class="form-label">الاسم الكامل *</label>
+          <input type="text" id="custName" class="form-control" required placeholder="مثال: عبد الله محمد الغزي">
+        </div>
+        <div class="form-group">
+          <label class="form-label">البريد الإلكتروني *</label>
+          <input type="email" id="custEmail" class="form-control" required placeholder="name@example.com">
+        </div>
+      </div>
+
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+        <div class="form-group">
+          <label class="form-label">الدولة *</label>
+          <select id="custCountry" class="form-control" required>
+            <option value="اليمن" selected>🇾🇪 الجمهورية اليمنية (Yemen)</option>
+            <option value="السعودية">🇸🇦 المملكة العربية السعودية</option>
+            <option value="عمان">🇴🇲 سلطنة عمان</option>
+            <option value="الإمارات">🇦🇪 دولة الإمارات العربية المتحدة</option>
+            <option value="أخرى">🌍 دولة أخرى</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">المحافظة / المدينة *</label>
+          <select id="custCity" class="form-control" required>
+            <optgroup label="🇾🇪 محافظات الجمهورية اليمنية">
+              <option value="صنعاء" selected>صنعاء (Sana'a) - أمانة العاصمة والمحافظة</option>
+              <option value="عدن">عدن (Aden) - المعلا، خور مكسر، كريتر، الشيخ عثمان، المنصورة</option>
+              <option value="تعز">تعز (Taiz) - الحوبان، المدينة، التربة</option>
+              <option value="حضرموت - المكلا">حضرموت - المكلا (Mukalla)</option>
+              <option value="حضرموت - سيئون">حضرموت - سيئون وتريم والوادي</option>
+              <option value="الحديدة">الحديدة (Hodeidah) - الميناء، باجل، الزيدية</option>
+              <option value="إب">إب (Ibb) - المدينة، يريم، القاعدة، العدين</option>
+              <option value="ذمار">ذمار (Dhamar) - المدينة، معبر</option>
+              <option value="مأرب">مأرب (Marib) - المدينة والوادي</option>
+              <option value="شبوة - عتق">شبوة - عتق وبيحان (Shabwah)</option>
+              <option value="المهرة - الغيضة">المهرة - الغيضة وحوف (Al Mahrah)</option>
+              <option value="لحج">لحج - الحوطة وطور الباحة</option>
+              <option value="أبين - زنجبار">أبين - زنجبار وجعار ولودر</option>
+              <option value="البيضاء">البيضاء ورداع ومكيراس</option>
+              <option value="حجة">حجة (Hajjah) - المدينة وعبس</option>
+              <option value="صعدة">صعدة (Saada)</option>
+              <option value="الضالع">الضالع (Ad Dali) - دمت وقعطبة</option>
+              <option value="عمران">عمران (Amran) - خمر وريدة</option>
+              <option value="الجوف">الجوف (Al Jawf) - الحزم</option>
+              <option value="المحويت">المحويت (Al Mahwit) - شبام كوكبان</option>
+              <option value="ريمة">ريمة (Raymah) - الجبين</option>
+              <option value="أرخبيل سقطرى">أرخبيل سقطرى (Socotra) - حديبو</option>
+            </optgroup>
+            <optgroup label="🌍 دول ومدن أخرى">
+              <option value="الرياض - السعودية">المملكة العربية السعودية - الرياض</option>
+              <option value="جدة - السعودية">المملكة العربية السعودية - جدة</option>
+              <option value="مسقط - عمان">سلطنة عمان - مسقط</option>
+              <option value="دبي - الإمارات">الإمارات - دبي</option>
+              <option value="أخرى">مدينة / دولة أخرى</option>
+            </optgroup>
+          </select>
+        </div>
+      </div>
+
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+        <div class="form-group">
+          <label class="form-label">رقم الجوال للتوصيل *</label>
+          <input type="tel" id="custPhone" class="form-control" required placeholder="+967 7X XXX XXXX (يمن موبايل / يو / سبأفون)">
+        </div>
+        <div class="form-group">
+          <label class="form-label">المديرية / الحي *</label>
+          <input type="text" id="custDistrict" class="form-control" required placeholder="مثال: شارع حدة، المعلا، الدائري...">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">العنوان بالتفصيل وأقرب نقطة دالة *</label>
+        <textarea id="custAddress" class="form-control" rows="3" required placeholder="اسم الشارع، رقم المبنى، جوار مسجد أو معلم بارز، أو اسم فرع شركة الشحن (النجم، الكريمي، المحيط)..."></textarea>
+      </div>
+
+      <h3 style="font-size:1.2rem; font-weight:800; margin:30px 0 20px; border-bottom:1px solid var(--border-color); padding-bottom:12px;">
+        💰 طريقة الدفع
+      </h3>
+      <div style="display:flex; flex-direction:column; gap:12px;">
+        <label style="background:var(--bg-surface); border:1px solid var(--border-color); border-radius:8px; padding:16px; display:flex; align-items:center; gap:12px; cursor:pointer;">
+          <input type="radio" name="payMethod" value="cod" checked style="accent-color:var(--primary);">
+          <div><strong>💵 الدفع عند الاستلام (COD) / التسليم اليدوي</strong><br><small style="color:var(--text-muted);">ادفع نقداً عند استلام شحنتك وفحص الهاتف في صنعاء، عدن، أو أي محافظة</small></div>
+        </label>
+        <label style="background:var(--bg-surface); border:1px solid var(--border-color); border-radius:8px; padding:16px; display:flex; align-items:center; gap:12px; cursor:pointer;">
+          <input type="radio" name="payMethod" value="yemen_transfer" style="accent-color:var(--primary);">
+          <div><strong>🏦 تحويل عبر محفظة أو صرافة يمنية (الكريمي / ون كاش / جايبي / فلوسك)</strong><br><small style="color:var(--text-muted);">تحويل مباشر ومحمي عبر شبكات الصرافة المحلية المعتمدة في اليمن</small></div>
+        </label>
+        <label style="background:var(--bg-surface); border:1px solid var(--border-color); border-radius:8px; padding:16px; display:flex; align-items:center; gap:12px; cursor:pointer;">
+          <input type="radio" name="payMethod" value="card" style="accent-color:var(--primary);">
+          <div><strong>💳 بطاقة مدى / فيزا / ماستركارد (دفع إلكتروني فوري)</strong><br><small style="color:var(--text-muted);">بوابة دفع رقمية عالمية مشفرة ببروتوكول SSL الآمن</small></div>
+        </label>
+      </div>
+    </div>
+
+    <!-- Summary Column -->
+    <div class="summary-card" id="checkoutSummary"></div>
+  </div>
+</form>
+
+<script>
+function renderCheckoutSummary() {
+  const { items, subtotal } = Cart.getItemsDetails();
+  if (items.length === 0) {
+    window.location.href = 'cart.html';
+    return;
+  }
+  const shipping = subtotal >= 250 ? 0 : 15;
+  const grandTotal = subtotal + shipping;
+
+  const itemsList = items.map(i => `
+    <div style="display:flex; justify-content:space-between; font-size:0.875rem; margin-bottom:8px;">
+      <span>${getLang()==='ar'?i.product.name_ar:i.product.name_en} x${i.quantity}</span>
+      <strong>$${i.line_total.toFixed(2)}</strong>
+    </div>
+  `).join('');
+
+  document.getElementById('checkoutSummary').innerHTML = `
+    <h3 style="font-size:1.25rem; font-weight:800; border-bottom:1px solid var(--border-color); padding-bottom:12px; margin-bottom:16px;">ملخص الطلب</h3>
+    <div style="max-height:220px; overflow-y:auto; margin-bottom:16px;">${itemsList}</div>
+    <div class="summary-row"><span>المجموع الفرعي:</span> <strong>$${subtotal.toFixed(2)}</strong></div>
+    <div class="summary-row"><span>الشحن:</span> <strong>${shipping===0?'<span style="color:var(--success);">مجاني</span>':'$15.00'}</strong></div>
+    <div class="summary-row total"><span>المجموع الإجمالي:</span> <span style="color:var(--primary);">$${grandTotal.toFixed(2)}</span></div>
+    <button type="submit" class="btn-primary" style="margin-top:24px; padding:15px;">🚀 تأكيد وإرسال الطلب الآن</button>
+  `;
+}
+
+function handlePlaceOrder(e) {
+  e.preventDefault();
+  const { items, subtotal } = Cart.getItemsDetails();
+  const shipping = subtotal >= 250 ? 0 : 15;
+  const grandTotal = subtotal + shipping;
+  const orderNum = 'ORD-' + new Date().getFullYear() + '-' + Math.floor(10000 + Math.random() * 90000);
+
+  const country = document.getElementById('custCountry').value;
+  const city = document.getElementById('custCity').value;
+  const district = document.getElementById('custDistrict').value;
+  const rawAddress = document.getElementById('custAddress').value;
+  const fullAddress = `${district}، ${rawAddress} (${country})`;
+
+  const order = {
+    order_number: orderNum,
+    customer_name: document.getElementById('custName').value,
+    customer_email: document.getElementById('custEmail').value,
+    customer_phone: document.getElementById('custPhone').value,
+    shipping_country: country,
+    shipping_city: city,
+    shipping_address: fullAddress,
+    payment_method: document.querySelector('input[name="payMethod"]:checked').value,
+    subtotal: subtotal,
+    shipping_cost: shipping,
+    discount_amount: 0,
+    grand_total: grandTotal,
+    status: 'pending',
+    created_at: new Date().toLocaleString(),
+    items: items.map(i => ({
+      product_name: getLang() === 'ar' ? i.product.name_ar : i.product.name_en,
+      quantity: i.quantity,
+      price: i.unit_price,
+      subtotal: i.line_total
+    }))
+  };
+
+  Orders.create(order);
+  Cart.clear();
+  window.location.href = `order-confirmation.html?order=${orderNum}`;
+}
+
+document.addEventListener('DOMContentLoaded', renderCheckoutSummary);
+</script>
+  </div>
+</main>
+
+<!-- Mobile Bottom Navigation Bar (App Experience on phones) -->
+<nav class="mobile-bottom-nav">
+  <div class="mobile-bottom-nav-inner">
+    <a href="index.html" class="mobile-nav-link">
+      <span class="nav-icon">🏠</span>
+      <span>الرئيسية</span>
+    </a>
+    <a href="products.html" class="mobile-nav-link">
+      <span class="nav-icon">📱</span>
+      <span>المنتجات</span>
+    </a>
+    <a href="cart.html" class="mobile-nav-link">
+      <span class="nav-icon">🛒</span>
+      <span>السلة</span>
+      <span class="badge-count" id="cartBadgeMobile" style="display:none;">0</span>
+    </a>
+    <a href="order-tracking.html" class="mobile-nav-link">
+      <span class="nav-icon">📦</span>
+      <span>تتبع الطلب</span>
+    </a>
+    <a href="admin.html" class="mobile-nav-link" style="color:var(--primary);">
+      <span class="nav-icon">⚙️</span>
+      <span>الإدارة</span>
+    </a>
+  </div>
+</nav>
+
+<footer class="main-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="assets/images/logo.svg" alt="متجر الغزي فون" style="height: 42px; margin-bottom: 16px;">
+        <p>متجر الغزي فون (AL GHAZI PHONE) هو وجهتك الرائدة في عالم الهواتف الذكية والإلكترونيات الأصلية 100%. نحرص على تقديم أفضل المنتجات بأفضل الأسعار مع خدمات ما بعد البيع المتميزة والضمان الشامل.</p>
+        <div style="margin-top: 16px; display: flex; gap: 12px; font-size: 1.25rem;">
+          <span>𝕏</span> <span>📸</span> <span>🎵</span> <span>👻</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>روابط سريعة</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="products.html">جميع المنتجات</a></li>
+          <li><a href="products.html?cat=phones">الهواتف الذكية</a></li>
+          <li><a href="products.html?cat=headphones">السماعات</a></li>
+          <li><a href="products.html?cat=accessories">الإكسسوارات</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>خدمة العملاء والضمان</h4>
+        <ul class="footer-links">
+          <li><a href="order-tracking.html">تتبع شحنتك</a></li>
+          <li><a href="about.html#warranty">الضمان والصيانة</a></li>
+          <li><a href="about.html#returns">سياسة الاستبدال والاسترجاع</a></li>
+          <li><a href="admin.html">لوحة تحكم المدير والموظف</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>النشرة البريدية والتواصل</h4>
+        <p>اشترك للحصول على أحدث العروض والخصومات الحصرية.</p>
+        <div style="margin-top: 14px; display: flex; gap: 8px;">
+          <input type="email" placeholder="بريدك الإلكتروني..." style="flex:1; background:var(--bg-surface); border:1px solid var(--border-color); border-radius:var(--radius-sm); padding:10px 14px; color:#fff;">
+          <button onclick="showToast('شكراً لاشتراكك في النشرة!', 'success')" class="btn-primary" style="width:auto; padding:10px 18px; font-size:0.875rem;">اشتراك</button>
+        </div>
+        <div style="margin-top: 18px; font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
+          <div>📍 الجمهورية اليمنية: صنعاء - عدن - حضرموت (توصيل لكافة المحافظات)</div>
+          <div>📞 +967 770 123 456 / +966 50 123 4567</div>
+          <div>✉️ support@alghazi.com</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>جميع الحقوق محفوظة © متجر الغزي فون - AL GHAZI PHONE 2026</div>
+      <div style="display:flex; align-items:center; gap:12px;">
+        <span>🔒 دفع آمن ومحمي:</span>
+        <span style="background:var(--bg-surface); padding:3px 8px; border-radius:4px;">MADA</span>
+        <span style="background:var(--bg-surface); padding:3px 8px; border-radius:4px;">VISA</span>
+        <span style="background:var(--bg-surface); padding:3px 8px; border-radius:4px;">Apple Pay</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/966501234567" class="floating-whatsapp" target="_blank" title="WhatsApp Support">💬</a>
+<script src="assets/js/main.js"></script>
+<script>
+// Sync mobile cart badge
+document.addEventListener('DOMContentLoaded', () => {
+  const mb = document.getElementById('cartBadgeMobile');
+  if (mb) {
+    const c = Cart.getCount();
+    mb.textContent = c;
+    mb.style.display = c > 0 ? 'flex' : 'none';
+  }
+});
+</script>
+</body>
+</html>

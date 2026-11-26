@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <linearGradient id="deviceGrad_sony-wh1000xm5.svg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#141E33"/>
+      <stop offset="100%" stop-color="#0B132B"/>
+    </linearGradient>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0B132B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="500" height="500" fill="#0C1427" rx="16"/>
+  <circle cx="250" cy="240" r="180" fill="url(#bgGlow)"/>
+
+  <!-- Category Specific Illustration -->
+
+  <!-- Headphone Vector -->
+  <g transform="translate(130, 80)" filter="url(#shadow)">
+    <!-- Headband Arch -->
+    <path d="M 40 170 C 40 50, 200 50, 200 170" fill="none" stroke="url(#deviceGrad_sony-wh1000xm5.svg)" stroke-width="16" stroke-linecap="round"/>
+    <!-- Soft Headband Cushion -->
+    <path d="M 60 140 C 60 75, 180 75, 180 140" fill="none" stroke="#243048" stroke-width="8" stroke-linecap="round"/>
+    
+    <!-- Left Ear Cup -->
+    <g transform="translate(15, 150)">
+      <rect x="0" y="0" width="50" height="90" rx="25" fill="url(#deviceGrad_sony-wh1000xm5.svg)"/>
+      <rect x="25" y="8" width="28" height="74" rx="14" fill="#141E33"/>
+      <circle cx="25" cy="45" r="14" fill="#0B132B"/>
+    </g>
+
+    <!-- Right Ear Cup -->
+    <g transform="translate(175, 150)">
+      <rect x="0" y="0" width="50" height="90" rx="25" fill="url(#deviceGrad_sony-wh1000xm5.svg)"/>
+      <rect x="-3" y="8" width="28" height="74" rx="14" fill="#141E33"/>
+      <circle cx="25" cy="45" r="14" fill="#0B132B"/>
+    </g>
+
+    <!-- Sound waves -->
+    <path d="M 0 195 Q -20 195 -20 195" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 240 195 Q 260 195 260 195" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+    <text x="120" y="290" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="13" fill="#FFFFFF" text-anchor="middle">HI-RES AUDIO</text>
+  </g>
+
+  <!-- Brand & Model Tag -->
+  <g transform="translate(250, 465)">
+    <text x="0" y="0" font-family="'Segoe UI', 'Tajawal', Cairo, sans-serif" font-weight="700" font-size="14" fill="#A0AEC0" text-anchor="middle">
+      Sony — WH-1000XM5 ANC
+    </text>
+  </g>
+</svg>

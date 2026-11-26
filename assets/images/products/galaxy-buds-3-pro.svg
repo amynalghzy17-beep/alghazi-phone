@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <linearGradient id="deviceGrad_galaxy-buds-3-pro.svg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#141E33"/>
+      <stop offset="100%" stop-color="#0B132B"/>
+    </linearGradient>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#CBD5E1" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0B132B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="500" height="500" fill="#0C1427" rx="16"/>
+  <circle cx="250" cy="240" r="180" fill="url(#bgGlow)"/>
+
+  <!-- Category Specific Illustration -->
+
+  <!-- Earbuds & Case Vector -->
+  <g transform="translate(130, 90)" filter="url(#shadow)">
+    <!-- Charging Case -->
+    <rect x="40" y="100" width="160" height="130" rx="40" fill="url(#deviceGrad_galaxy-buds-3-pro.svg)" stroke="#3A4D6B" stroke-width="2"/>
+    <!-- Case Seam / Lid Line -->
+    <line x1="40" y1="140" x2="200" y2="140" stroke="#050811" stroke-width="3"/>
+    <!-- LED Indicator -->
+    <circle cx="120" cy="170" r="4" fill="#00E5FF"/>
+    
+    <!-- Left Earbud (Floating) -->
+    <g transform="translate(45, 10)">
+      <circle cx="25" cy="25" r="22" fill="url(#deviceGrad_galaxy-buds-3-pro.svg)"/>
+      <rect x="20" y="35" width="10" height="40" rx="5" fill="url(#deviceGrad_galaxy-buds-3-pro.svg)"/>
+      <circle cx="25" cy="25" r="12" fill="#141E33"/>
+    </g>
+
+    <!-- Right Earbud (Floating) -->
+    <g transform="translate(150, 10)">
+      <circle cx="25" cy="25" r="22" fill="url(#deviceGrad_galaxy-buds-3-pro.svg)"/>
+      <rect x="20" y="35" width="10" height="40" rx="5" fill="url(#deviceGrad_galaxy-buds-3-pro.svg)"/>
+      <circle cx="25" cy="25" r="12" fill="#141E33"/>
+    </g>
+    
+    <text x="120" y="275" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="13" fill="#FFFFFF" text-anchor="middle">ACTIVE NOISE CANCEL</text>
+  </g>
+
+  <!-- Brand & Model Tag -->
+  <g transform="translate(250, 465)">
+    <text x="0" y="0" font-family="'Segoe UI', 'Tajawal', Cairo, sans-serif" font-weight="700" font-size="14" fill="#A0AEC0" text-anchor="middle">
+      Samsung — Galaxy Buds 3 Pro
+    </text>
+  </g>
+</svg>

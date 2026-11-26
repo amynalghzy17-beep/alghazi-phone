@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="60%" stop-color="#1C2541"/>
+      <stop offset="100%" stop-color="#070b19"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#3A86FF"/>
+    </linearGradient>
+    <filter id="cardGlow">
+      <feDropShadow dx="0" dy="15" stdDeviation="25" flood-color="#00E5FF" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="450" fill="url(#bg)"/>
+
+  <!-- Cybernetic Grid & Decorative Circles -->
+  <g opacity="0.08" stroke="#FFFFFF" stroke-width="1">
+    <line x1="0" y1="90" x2="1200" y2="90" />
+    <line x1="0" y1="180" x2="1200" y2="180" />
+    <line x1="0" y1="270" x2="1200" y2="270" />
+    <line x1="0" y1="360" x2="1200" y2="360" />
+    <line x1="200" y1="0" x2="200" y2="450" />
+    <line x1="400" y1="0" x2="400" y2="450" />
+    <line x1="600" y1="0" x2="600" y2="450" />
+    <line x1="800" y1="0" x2="800" y2="450" />
+    <line x1="1000" y1="0" x2="1000" y2="450" />
+  </g>
+  <circle cx="950" cy="225" r="240" fill="#00E5FF" opacity="0.12" filter="blur(60px)"/>
+  <circle cx="150" cy="80" r="120" fill="#3A86FF" opacity="0.1" filter="blur(40px)"/>
+
+  <!-- Graphic Phone Mockup -->
+  <g transform="translate(850, 60)" filter="url(#cardGlow)">
+    <!-- Phone Body -->
+    <rect x="0" y="0" width="180" height="330" rx="32" fill="#1C2541" stroke="#00E5FF" stroke-width="4"/>
+    <!-- Screen Inner -->
+    <rect x="8" y="8" width="164" height="314" rx="26" fill="#0B132B"/>
+    <!-- Screen Content Gradient -->
+    <rect x="14" y="14" width="152" height="302" rx="22" fill="url(#bg)" opacity="0.9"/>
+    <!-- Dynamic Island -->
+    <rect x="65" y="24" width="50" height="14" rx="7" fill="#000000"/>
+    <circle cx="76" cy="31" r="3" fill="#00E5FF"/>
+    <!-- Sleek visual art inside phone -->
+    <circle cx="90" cy="150" r="45" fill="none" stroke="url(#accentGrad)" stroke-width="3"/>
+    <polygon points="90,120 120,175 60,175" fill="none" stroke="#00E5FF" stroke-width="2"/>
+    <text x="90" y="235" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="14" fill="#FFFFFF" text-anchor="middle">AL GHAZI</text>
+    <text x="90" y="255" font-family="'Segoe UI', sans-serif" font-weight="600" font-size="11" fill="#00E5FF" text-anchor="middle">5G FLAGSHIP</text>
+  </g>
+
+  <!-- Left Accent / Overlapping mini phone -->
+  <g transform="translate(740, 110)" opacity="0.85">
+    <rect x="0" y="0" width="150" height="270" rx="24" fill="#141E33" stroke="#3A86FF" stroke-width="2"/>
+    <rect x="6" y="6" width="138" height="258" rx="20" fill="#0B132B"/>
+    <rect x="55" y="16" width="40" height="10" rx="5" fill="#000000"/>
+    <text x="75" y="140" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="12" fill="#8892B0" text-anchor="middle">OFFICIAL</text>
+    <text x="75" y="160" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="14" fill="#00E5FF" text-anchor="middle">WARRANTY</text>
+  </g>
+
+  <!-- Text / Content -->
+  <g transform="translate(90, 120)">
+    <rect x="0" y="0" width="160" height="32" rx="16" fill="#00E5FF" fill-opacity="0.2"/>
+    <text x="80" y="21" font-family="'Segoe UI', Cairo, sans-serif" font-weight="700" font-size="13" fill="#00E5FF" text-anchor="middle">
+      خصومات حصرية • EXCLUSIVE OFFERS
+    </text>
+
+    <text x="0" y="85" font-family="'Segoe UI', Cairo, sans-serif" font-weight="900" font-size="46" fill="#FFFFFF">
+      أقوى عروض الهواتف الذكية
+    </text>
+    <text x="0" y="135" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="32" fill="url(#accentGrad)">
+      FLAGSHIP PHONES 2026
+    </text>
+    <text x="0" y="180" font-family="'Segoe UI', Cairo, sans-serif" font-weight="500" font-size="18" fill="#A0AEC0">
+      أحدث الهواتف الذكية الأصلية 100% مع ضمان رسمي وتوصيل فوري لجميع المدن
+    </text>
+  </g>
+</svg>

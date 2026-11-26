@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <linearGradient id="deviceGrad_apple-watch-ultra-2.svg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#7C2D12"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#141E33"/>
+      <stop offset="100%" stop-color="#0B132B"/>
+    </linearGradient>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0B132B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="500" height="500" fill="#0C1427" rx="16"/>
+  <circle cx="250" cy="240" r="180" fill="url(#bgGlow)"/>
+
+  <!-- Category Specific Illustration -->
+
+  <!-- Smartwatch Vector -->
+  <g transform="translate(150, 70)" filter="url(#shadow)">
+    <!-- Watch Straps -->
+    <rect x="60" y="0" width="80" height="90" rx="12" fill="#1C2541"/>
+    <rect x="60" y="270" width="80" height="90" rx="12" fill="#1C2541"/>
+    <!-- Watch Body -->
+    <rect x="25" y="70" width="150" height="180" rx="38" fill="url(#deviceGrad_apple-watch-ultra-2.svg)" stroke="#3A4D6B" stroke-width="3"/>
+    <!-- Watch Screen -->
+    <rect x="37" y="82" width="126" height="156" rx="28" fill="#050811"/>
+    <!-- Screen Dial -->
+    <circle cx="100" cy="160" r="50" fill="none" stroke="#F97316" stroke-width="4" stroke-dasharray="20 10"/>
+    <text x="100" y="155" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="24" fill="#FFFFFF" text-anchor="middle">10:45</text>
+    <text x="100" y="180" font-family="'Segoe UI', sans-serif" font-weight="700" font-size="12" fill="#00E5FF" text-anchor="middle">AM • 128 BPM</text>
+    <!-- Digital Crown Button -->
+    <rect x="175" y="110" width="10" height="34" rx="4" fill="#718096"/>
+  </g>
+
+  <!-- Brand & Model Tag -->
+  <g transform="translate(250, 465)">
+    <text x="0" y="0" font-family="'Segoe UI', 'Tajawal', Cairo, sans-serif" font-weight="700" font-size="14" fill="#A0AEC0" text-anchor="middle">
+      Apple — Apple Watch Ultra 2
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "name": "متجر الغزي فون - AL GHAZI PHONE",
+  "short_name": "الغزي فون",
+  "description": "متجر الغزي فون لبيع أحدث الهواتف الذكية والأجهزة الأصلية",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#00e5ff",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/images/logo.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

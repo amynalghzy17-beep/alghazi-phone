@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لوحة التحكم | متجر الغزي فون - AL GHAZI PHONE</title>
+
+  <!-- SEO & Search Engine Optimization (البحث باسم متجر الغزي فون) -->
+  <meta name="description" content="متجر الغزي فون (AL GHAZI PHONE) هو وجهتك الأولى لشراء أحدث الهواتف الذكية الأصلية (آيفون، سامسونج، شاومي)، السماعات، والساعات الذكية بضمان معتمد وأفضل الأسعار.">
+  <meta name="keywords" content="متجر الغزي فون, الغزي فون, متجر الغزي, الغزي للهواتف, AL GHAZI PHONE, alghazi phone, alghaziphone, متجر جوالات, هواتف ذكية, ايفون 16, سامسونج s25 ultra">
+  <meta name="author" content="متجر الغزي فون">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / WhatsApp & Social Previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="لوحة التحكم | متجر الغزي فون - AL GHAZI PHONE">
+  <meta property="og:description" content="متجر الغزي فون - أفضل متجر إلكتروني للهواتف الذكية والإلكترونيات الأصلية مع شحن سريع وضمان شامل.">
+  <meta property="og:site_name" content="متجر الغزي فون - AL GHAZI PHONE">
+  <meta property="og:image" content="assets/images/logo.svg">
+
+  <!-- Mobile Web App & PWA -->
+  <meta name="theme-color" content="#00E5FF">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="الغزي فون">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="apple-touch-icon" href="assets/images/logo.svg">
+
+  <!-- Schema.org JSON-LD for Search Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ElectronicsStore",
+    "name": "متجر الغزي فون",
+    "alternateName": ["الغزي فون", "AL GHAZI PHONE", "متجر الغزي"],
+    "description": "متجر الغزي فون - أفضل متجر إلكتروني للهواتف الذكية والأجهزة الأصلية.",
+    "telephone": "+966501234567",
+    "priceRange": "$$"
+  }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/store-data.js"></script>
+</head>
+<body dir="rtl">
+
+<!-- Top Bar -->
+<div class="top-bar">
+  <div class="container top-bar-inner">
+    <div class="top-bar-left">
+      <span>🚚 متجر الغزي فون | شحن مجاني وسريع للطلبات فوق 250$ في جميع المدن!</span>
+    </div>
+    <div class="top-bar-right">
+      <span>خدمة العملاء: +966 50 123 4567</span>
+      <a href="order-tracking.html">تتبع شحنتك</a>
+      <button onclick="setLang(getLang() === 'ar' ? 'en' : 'ar')" class="lang-switch">
+        🌐 <span>العربية / English</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="main-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo-link">
+      <img src="assets/images/logo.svg" alt="متجر الغزي فون - AL GHAZI PHONE" class="logo-img">
+    </a>
+
+    <div class="header-search">
+      <form action="products.html" method="GET">
+        <input type="text" name="q" class="search-input" placeholder="ابحث في متجر الغزي فون عن هاتف، ماركة، أو إكسسوار...">
+        <button type="submit" class="search-btn">
+          <span>🔍</span>
+          <span>بحث</span>
+        </button>
+      </form>
+    </div>
+
+    <div class="header-actions">
+      <a href="admin.html" class="action-btn" title="لوحة التحكم (مدير / موظف)">
+        <span>⚙️</span>
+        <span>الإدارة</span>
+      </a>
+      <a href="cart.html" class="action-btn cart-btn">
+        <span>🛒</span>
+        <span>السلة</span>
+        <span class="badge-count" id="cartBadgeCount" style="display:none;">0</span>
+      </a>
+      <button class="mobile-toggle">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- Navigation Menu -->
+<nav class="nav-bar">
+  <div class="container">
+    <ul class="nav-menu">
+      <li class="nav-item "><a href="index.html">🏠 الرئيسية</a></li>
+      <li class="nav-item "><a href="products.html">📱 جميع المنتجات</a></li>
+      <li class="nav-item"><a href="products.html?cat=phones">📲 الهواتف الذكية</a></li>
+      <li class="nav-item"><a href="products.html?cat=headphones">🎧 السماعات والصوتيات</a></li>
+      <li class="nav-item"><a href="products.html?cat=accessories">⚡ الإكسسوارات والشواحن</a></li>
+      <li class="nav-item"><a href="products.html?cat=smartwatches">⌚ الساعات الذكية</a></li>
+      <li class="nav-item "><a href="about.html">ℹ️ من نحن</a></li>
+      <li class="nav-item "><a href="contact.html">💬 اتصل بنا</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="main-content">
+  <div class="container" style="padding-top:15px;">
+    
+
+<div style="margin: 10px 0 60px;">
+  <!-- Top Navigation & Role Bar -->
+  <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:20px;">
+    <a href="index.html" class="btn-back" style="margin:0;">
+      <span>⬅️</span> <span>العودة للمتجر</span>
+    </a>
+    <div id="roleIndicator"></div>
+  </div>
+
+  <div id="adminRoot"></div>
+</div>
+
+<script>
+// --- Default Staff Users Seed ---
+const DEFAULT_STAFF_USERS = [
+  {
+    id: 1,
+    name: "سعد الغزي (المدير العام)",
+    username: "admin",
+    email: "admin@alghazi.com",
+    password: "admin123",
+    role: "manager",
+    phone: "+966501234567",
+    is_active: true,
+    created_at: "2026-01-10"
+  },
+  {
+    id: 2,
+    name: "فهد سالم الحارثي (موظف المبيعات)",
+    username: "staff",
+    email: "staff@alghazi.com",
+    password: "staff123",
+    role: "staff",
+    phone: "+966509876543",
+    is_active: true,
+    created_at: "2026-02-15"
+  }
+];
+
+function getStaffUsers() {
+  const data = localStorage.getItem('alghazi_staff_users');
+  if (!data) {
+    localStorage.setItem('alghazi_staff_users', JSON.stringify(DEFAULT_STAFF_USERS));
+    return DEFAULT_STAFF_USERS;
+  }
+  try {
+    return JSON.parse(data);
+  } catch (e) {
+    localStorage.setItem('alghazi_staff_users', JSON.stringify(DEFAULT_STAFF_USERS));
+    return DEFAULT_STAFF_USERS;
+  }
+}
+
+function saveStaffUsers(users) {
+  localStorage.setItem('alghazi_staff_users', JSON.stringify(users));
+}
+
+function getAdminAuth() {
+  return JSON.parse(sessionStorage.getItem('alghazi_auth') || 'null');
+}
+
+function logoutAdmin() {
+  sessionStorage.removeItem('alghazi_auth');
+  renderAdmin();
+}
+
+function handleAdminLogin(event) {
+  event.preventDefault();
+  const userInput = document.getElementById('adminLoginUser').value.trim();
+  const passInput = document.getElementById('adminLoginPass').value.trim();
+  const errorBox = document.getElementById('adminLoginError');
+
+  if (!userInput || !passInput) {
+    errorBox.style.display = 'block';
+    errorBox.innerHTML = '⚠️ يرجى إدخال اسم المستخدم وكلمة المرور للمتابعة!';
+    return;
+  }
+
+  const staffList = getStaffUsers();
+  const matched = staffList.find(u => 
+    (u.username.toLowerCase() === userInput.toLowerCase() || u.email.toLowerCase() === userInput.toLowerCase()) &&
+    u.password === passInput
+  );
+
+  if (!matched) {
+    errorBox.style.display = 'block';
+    errorBox.innerHTML = '❌ خطأ: اسم المستخدم أو كلمة المرور غير صحيحة! يرجى التحقق من البيانات والمحاولة مجدداً.';
+    return;
+  }
+
+  if (matched.is_active === false) {
+    errorBox.style.display = 'block';
+    errorBox.innerHTML = '🚫 عذراً، تم إيقاف أو تعطيل هذا الحساب من قبل المدير العام.';
+    return;
+  }
+
+  // Save authentication session
+  sessionStorage.setItem('alghazi_auth', JSON.stringify({
+    id: matched.id,
+    name: matched.name,
+    email: matched.email,
+    username: matched.username,
+    role: matched.role
+  }));
+
+  showToast(`مرحباً بك، ${matched.name}`, 'success');
+  renderAdmin();
+}
+
+function handleAddStaff(event) {
+  event.preventDefault();
+  const name = document.getElementById('newStaffName').value.trim();
+  const username = document.getElementById('newStaffUser').value.trim().toLowerCase();
+  const email = document.getElementById('newStaffEmail').value.trim().toLowerCase();
+  const password = document.getElementById('newStaffPass').value.trim();
+  const role = document.getElementById('newStaffRole').value;
+  const phone = document.getElementById('newStaffPhone').value.trim();
+
+  if (!name || !username || !password) {
+    alert('يرجى ملء جميع الحقول الإلزامية: الاسم، اسم الدخول، وكلمة المرور.');
+    return;
+  }
+
+  if (password.length < 4) {
+    alert('كلمة المرور يجب أن لا تقل عن 4 خانات.');
+    return;
+  }
+
+  const staffList = getStaffUsers();
+  if (staffList.some(u => u.username.toLowerCase() === username || (email && u.email.toLowerCase() === email))) {
+    alert('اسم المستخدم أو البريد الإلكتروني مسجل مسبقاً لموظف آخر! يرجى اختيار اسم مختلف.');
+    return;
+  }
+
+  const newStaff = {
+    id: Date.now(),
+    name: name,
+    username: username,
+    email: email || `${username}@alghazi.com`,
+    password: password,
+    role: role,
+    phone: phone || '—',
+    is_active: true,
+    created_at: new Date().toISOString().split('T')[0]
+  };
+
+  staffList.push(newStaff);
+  saveStaffUsers(staffList);
+  showToast(`تمت إضافة الموظف (${name}) بنجاح! يمكنه الآن تسجيل الدخول مباشرة ببياناته.`, 'success');
+  renderAdmin();
+}
+
+function deleteStaffMember(staffId, staffName) {
+  if (staffId === 1) {
+    alert('لا يمكن حذف حساب المدير العام الأساسي للنظام.');
+    return;
+  }
+  if (!confirm(`هل أنت متأكد من حذف الموظف (${staffName}) نهائياً من المتجر؟
+لن يتمكن من تسجيل الدخول إلى لوحة التحكم بعد الحذف.`)) {
+    return;
+  }
+  let staffList = getStaffUsers();
+  staffList = staffList.filter(u => u.id !== staffId);
+  saveStaffUsers(staffList);
+  showToast(`تم حذف الموظف (${staffName}) بنجاح.`, 'info');
+  renderAdmin();
+}
+
+function toggleStaffStatus(staffId) {
+  if (staffId === 1) {
+    alert('لا يمكن تعطيل حساب المدير العام الأساسي.');
+    return;
+  }
+  let staffList = getStaffUsers();
+  const st = staffList.find(u => u.id === staffId);
+  if (st) {
+    st.is_active = !st.is_active;
+    saveStaffUsers(staffList);
+    showToast(`تم تغيير حالة حساب الموظف (${st.name}) إلى ${st.is_active ? 'نشط' : 'معطل'}.`, 'info');
+    renderAdmin();
+  }
+}
+
+// Handle Update Manager's Own Profile (Name + Password)
+function handleUpdateManagerProfile(event) {
+  event.preventDefault();
+  const newName = document.getElementById('mgrNewName').value.trim();
+  const currPass = document.getElementById('currMgrPass').value.trim();
+  const newPass = document.getElementById('newMgrPass').value.trim();
+  const confPass = document.getElementById('confMgrPass').value.trim();
+  const auth = getAdminAuth();
+
+  if (!auth) return;
+  const staffList = getStaffUsers();
+  const me = staffList.find(u => u.id === auth.id || u.username === auth.username);
+
+  if (!me) {
+    alert('حدث خطأ أثناء العثور على حساب المدير.');
+    return;
+  }
+
+  if (!newName) {
+    alert('⚠️ لا يمكن ترك اسم المدير العام فارغاً!');
+    return;
+  }
+
+  // If user entered password fields
+  if (newPass || currPass) {
+    if (me.password !== currPass) {
+      alert('⚠️ كلمة المرور الحالية غير صحيحة! يرجى التأكد وإعادة المحاولة.');
+      return;
+    }
+    if (newPass.length < 4) {
+      alert('⚠️ كلمة المرور الجديدة يجب أن لا تقل عن 4 خانات.');
+      return;
+    }
+    if (newPass !== confPass) {
+      alert('⚠️ كلمة المرور الجديدة وتأكيدها غير متطابقين!');
+      return;
+    }
+    me.password = newPass;
+  }
+
+  // Update Name
+  me.name = newName;
+  auth.name = newName;
+  sessionStorage.setItem('alghazi_auth', JSON.stringify(auth));
+  saveStaffUsers(staffList);
+
+  showToast(`✅ تم تحديث بيانات المدير العام بنجاح (الاسم: ${newName})!`, 'success');
+  renderAdmin();
+}
+
+// Handle Edit Employee Name & Permissions (Manager Only)
+function promptEditStaff(staffId) {
+  const staffList = getStaffUsers();
+  const st = staffList.find(u => u.id === staffId);
+  if (!st) return;
+
+  const newName = prompt(`✏️ تعديل اسم الموظف (${st.name}):
+
+أدخل الاسم الكامل الجديد:`, st.name);
+  if (newName === null) return;
+  const cleanName = newName.trim();
+  if (!cleanName) {
+    alert('⚠️ اسم الموظف لا يمكن أن يكون فارغاً!');
+    return;
+  }
+
+  const roleChoice = confirm(`⚙️ تحديد صلاحية ودور الموظف (${cleanName}):
+
+- اضغط [موافق OK] لتعيينه "👑 مدير مساعد" (صلاحية كاملة للمبيعات).
+- اضغط [إلغاء Cancel] للإبقاء عليه "💼 موظف متجر" (إدارة ومتابعة طلبات فقط).`);
+  const newRole = roleChoice ? 'manager' : 'staff';
+
+  st.name = cleanName;
+  st.role = newRole;
+  saveStaffUsers(staffList);
+  showToast(`✅ تم تحديث اسم الموظف وصلاحيته (${cleanName} - ${newRole === 'manager' ? '👑 مدير مساعد' : '💼 موظف متجر'}) بنجاح!`, 'success');
+  renderAdmin();
+}
+
+// Handle Reset / Change Employee Password
+function promptChangeStaffPassword(staffId, staffName) {
+  const staffList = getStaffUsers();
+  const st = staffList.find(u => u.id === staffId);
+  if (!st) return;
+
+  const newP = prompt(`🔑 تغيير كلمة مرور الموظف (${staffName}):
+كلمة المرور الحالية هي: [ ${st.password} ]
+
+أدخل كلمة المرور الجديدة:`, '');
+  if (newP === null) return;
+  const cleanP = newP.trim();
+  if (cleanP.length < 4) {
+    alert('⚠️ كلمة المرور يجب ألا تقل عن 4 خانات.');
+    return;
+  }
+
+  st.password = cleanP;
+  saveStaffUsers(staffList);
+  showToast(`✅ تم تغيير كلمة مرور الموظف (${staffName}) بنجاح إلى: ${cleanP}`, 'success');
+  renderAdmin();
+}
+
+function renderAdmin() {
+  const auth = getAdminAuth();
+  const root = document.getElementById('adminRoot');
+  const ind = document.getElementById('roleIndicator');
+
+  // If NOT logged in: Show Strict Password & Username Login Form
+  if (!auth) {
+    ind.innerHTML = '';
+    root.innerHTML = `
+      <div style="max-width:480px; margin:20px auto 40px; background:var(--bg-card); border:1px solid var(--border-color); border-radius:18px; padding:32px 26px; box-shadow:0 12px 35px rgba(0,0,0,0.5);">
+        <div style="text-align:center; margin-bottom:24px;">
+          <div style="font-size:3.2rem; margin-bottom:12px; filter:drop-shadow(0 0 12px rgba(0,229,255,0.4));">🔒</div>
+          <h2 style="font-size:1.6rem; font-weight:800; color:#fff; margin-bottom:6px;">تسجيل الدخول للوحة التحكم</h2>
+          <p style="color:var(--text-muted); font-size:0.875rem;">خاصة بالمدير العام وموظفي المتجر المصرح لهم فقط</p>
+        </div>
+
+        <div id="adminLoginError" class="alert alert-danger" style="display:none; margin-bottom:20px; font-size:0.85rem; padding:10px 14px;"></div>
+
+        <form onsubmit="handleAdminLogin(event)" style="display:flex; flex-direction:column; gap:16px;">
+          <div class="form-group" style="margin-bottom:0;">
+            <label class="form-label" style="font-weight:700;">اسم المستخدم أو البريد الإلكتروني *</label>
+            <input type="text" id="adminLoginUser" class="form-control" required placeholder="مثال: admin أو staff" style="padding:12px 14px; font-size:0.95rem;">
+          </div>
+
+          <div class="form-group" style="margin-bottom:0;">
+            <label class="form-label" style="font-weight:700;">كلمة المرور *</label>
+            <input type="password" id="adminLoginPass" class="form-control" required placeholder="••••••••" style="padding:12px 14px; font-size:0.95rem;">
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="padding:13px; font-size:1.05rem; font-weight:800; margin-top:8px; justify-content:center;">
+            🔓 دخول لوحة التحكم
+          </button>
+        </form>
+
+        <div style="margin-top:24px; padding:16px; background:var(--bg-surface); border:1px dashed rgba(0,229,255,0.3); border-radius:12px; font-size:0.825rem; color:var(--text-muted);">
+          <strong style="color:var(--primary); display:block; margin-bottom:8px;">💡 بيانات الدخول التجريبية المعتمدة:</strong>
+          <div style="display:flex; flex-direction:column; gap:6px;">
+            <div>👑 <strong>المدير العام:</strong> المستخدم: <code style="color:#fff;">admin</code> | كلمة المرور: <code style="color:#fff;">admin123</code></div>
+            <div>💼 <strong>موظف المتجر:</strong> المستخدم: <code style="color:#fff;">staff</code> | كلمة المرور: <code style="color:#fff;">staff123</code></div>
+            <div style="color:var(--text-dim); font-size:0.775rem; margin-top:4px;">(يمكن للمدير إضافة موظفين جدد بكلمات مرورهم الخاصة وحذفهم في أي وقت).</div>
+          </div>
+        </div>
+      </div>
+    `;
+    return;
+  }
+
+  // LOGGED IN VIEW:
+  const isMgr = auth.role === 'manager';
+  const orders = Orders.all();
+  const totalRev = orders.reduce((sum, o) => sum + (o.grand_total || 0), 0);
+  const totalProds = PRODUCTS_DATA.length;
+  const staffList = getStaffUsers();
+
+  ind.innerHTML = `
+    <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+      <span class="badge" style="background:${isMgr ? 'var(--primary)' : 'var(--accent)'}; color:#000; font-weight:800; font-size:0.85rem; padding:6px 12px;">
+        ${isMgr ? '👑 المدير العام' : '💼 موظف المتجر'}
+      </span>
+      <span style="font-size:0.9rem; font-weight:700; color:#fff;">${auth.name}</span>
+      <button onclick="logoutAdmin()" class="btn-sm btn-secondary-sm" style="padding:6px 12px; font-size:0.8rem; cursor:pointer;">🚪 تسجيل خروج</button>
+    </div>
+  `;
+
+  // Role Banner
+  const roleNotice = isMgr 
+    ? `<div class="alert alert-success" style="margin-bottom:20px; display:flex; align-items:center; gap:10px;">
+        <span style="font-size:1.5rem;">👑</span>
+        <div>
+          <strong>وضع المدير العام:</strong> لديك صلاحية كاملة على إدارة وتعيين الموظفين وحذفهم، الاطلاع على الإيرادات والأرباح، تعديل الأسعار، وإدارة المتجر.
+        </div>
+       </div>`
+    : `<div class="alert alert-warning" style="margin-bottom:20px; display:flex; align-items:center; gap:10px;">
+        <span style="font-size:1.5rem;">💼</span>
+        <div>
+          <strong>وضع الموظف:</strong> صلاحيتك مخصصة لإدارة وتحديث حالات الطلبات ومراقبة المخزون. تم حجب إدارة الموظفين والأرقام المالية وحقوق الحذف للأمان.
+        </div>
+       </div>`;
+
+  // Stats Grid
+  const revCard = isMgr 
+    ? `<div class="stat-card">
+        <div class="stat-icon" style="color:var(--primary);">💵</div>
+        <div class="stat-info"><h3>$${totalRev.toFixed(2)}</h3><p>إجمالي المبيعات والأرباح</p></div>
+       </div>`
+    : `<div class="stat-card" style="opacity:0.85;">
+        <div class="stat-icon" style="color:var(--text-dim);">🔒</div>
+        <div class="stat-info"><h3 style="font-size:1.1rem; color:var(--text-dim);">محمي (للمدير)</h3><p>الإيرادات المالية</p></div>
+       </div>`;
+
+  const staffCard = isMgr
+    ? `<div class="stat-card">
+        <div class="stat-icon" style="color:#10B981;">👥</div>
+        <div class="stat-info"><h3>${staffList.length} موظفين</h3><p>فريق العمل المسجل</p></div>
+       </div>`
+    : `<div class="stat-card">
+        <div class="stat-icon" style="color:#10B981;">👥</div>
+        <div class="stat-info"><h3>140+</h3><p>العملاء والتقييمات</p></div>
+       </div>`;
+
+  // Staff Table Rows (Manager Only)
+  const staffRows = staffList.map(s => `
+    <tr>
+      <td style="color:var(--text-muted);">${s.id}</td>
+      <td>
+        <strong style="color:#fff;">${s.name}</strong>
+        ${s.id === auth.id ? `<span class="badge" style="background:rgba(0,229,255,0.2); color:var(--primary); margin-right:6px;">أنت</span>` : ''}
+      </td>
+      <td><code style="color:var(--primary);">${s.username}</code><br><small style="color:var(--text-muted);">${s.email}</small></td>
+      <td><span style="font-family:monospace; background:rgba(255,255,255,0.06); padding:2px 6px; border-radius:4px;">${s.password}</span></td>
+      <td>
+        <span class="badge" style="background:${s.role === 'manager' ? 'var(--primary)' : 'var(--accent)'}; color:#000; font-weight:800; font-size:0.75rem;">
+          ${s.role === 'manager' ? '👑 مدير عام' : '💼 موظف متجر'}
+        </span>
+      </td>
+      <td>
+        <span class="status-badge ${s.is_active ? 'status-delivered' : 'status-cancelled'}">
+          ${s.is_active ? 'نشط' : 'معطل'}
+        </span>
+      </td>
+      <td>
+        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+          <button onclick="promptEditStaff(${s.id})" class="btn-sm btn-secondary-sm" style="font-size:0.75rem; padding:4px 8px;" title="تعديل اسم وصلاحية الموظف">
+            ✏️ تعديل
+          </button>
+          <button onclick="promptChangeStaffPassword(${s.id}, '${s.name}')" class="btn-sm btn-primary-sm" style="font-size:0.75rem; padding:4px 8px;" title="تغيير كلمة مرور الموظف">
+            🔑 كلمة المرور
+          </button>
+          ${s.id !== 1 && s.id !== auth.id ? `
+            <button onclick="toggleStaffStatus(${s.id})" class="btn-sm btn-secondary-sm" style="font-size:0.75rem; padding:4px 8px;" title="تفعيل / إيقاف">
+              ${s.is_active ? '⏸️ إيقاف' : '▶️ تفعيل'}
+            </button>
+            <button onclick="deleteStaffMember(${s.id}, '${s.name}')" class="btn-sm btn-danger-sm" style="font-size:0.75rem; padding:4px 8px;" title="حذف الموظف نهائياً">
+              🗑️ حذف
+            </button>
+          ` : `<span style="font-size:0.75rem; color:var(--text-dim); display:flex; align-items:center;">👑 الأساسي</span>`}
+        </div>
+      </td>
+    </tr>
+  `).join('');
+
+  // Manager Profile & Credentials Management Section (Manager Only)
+  const passwordSection = isMgr ? `
+    <div class="admin-card" style="margin-bottom:28px; border:1px solid rgba(0,229,255,0.45); box-shadow:0 6px 24px rgba(0,0,0,0.35);">
+      <div class="admin-card-header" style="background:rgba(0,229,255,0.08); display:flex; justify-content:space-between; align-items:center;">
+        <h3 class="admin-card-title">👑 إدارة حساب وبيانات المدير العام (تغيير الاسم وكلمة المرور)</h3>
+        <span class="badge" style="background:var(--primary); color:#000; font-weight:800;">المدير الرئيسي</span>
+      </div>
+      <form id="updateMgrProfileForm" onsubmit="handleUpdateManagerProfile(event)" style="padding:20px; background:var(--bg-surface);">
+        <p style="color:var(--text-muted); font-size:0.875rem; margin-bottom:16px;">
+          بصفتك المدير الرئيسي لمتجر الغزي فون، تملك الصلاحية الكاملة لتعديل اسمك المعروض وتحديث كلمة المرور الخاصة بك في أي وقت.
+        </p>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:14px; margin-bottom:16px;">
+          <div>
+            <label class="form-label" style="font-size:0.85rem; font-weight:700;">اسم المدير العام الكامل *</label>
+            <input type="text" id="mgrNewName" class="form-control" required value="${auth.name}" placeholder="الاسم الكامل" style="padding:10px 12px; font-size:0.9rem;">
+          </div>
+          <div>
+            <label class="form-label" style="font-size:0.85rem; font-weight:700;">كلمة المرور الحالية (للتحقق)</label>
+            <input type="password" id="currMgrPass" class="form-control" placeholder="••••••••" style="padding:10px 12px; font-size:0.9rem;">
+          </div>
+          <div>
+            <label class="form-label" style="font-size:0.85rem; font-weight:700;">كلمة المرور الجديدة (اختياري)</label>
+            <input type="password" id="newMgrPass" class="form-control" placeholder="اتركه فارغاً لتعديل الاسم فقط" style="padding:10px 12px; font-size:0.9rem;">
+          </div>
+          <div>
+            <label class="form-label" style="font-size:0.85rem; font-weight:700;">تأكيد كلمة المرور الجديدة</label>
+            <input type="password" id="confMgrPass" class="form-control" placeholder="أعد كتابة الجديدة" style="padding:10px 12px; font-size:0.9rem;">
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary" style="padding:11px 26px; font-size:0.925rem; font-weight:800;">
+          💾 حفظ وتحديث بيانات المدير العام
+        </button>
+      </form>
+    </div>
+  ` : '';
+
+  // Staff Management Section HTML (Visible ONLY to Manager)
+  const staffSection = isMgr ? `
+    <div class="admin-card" style="margin-bottom:28px; border:1px solid rgba(0,229,255,0.35);">
+      <div class="admin-card-header" style="background:rgba(0,229,255,0.05); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+        <h3 class="admin-card-title">👥 إدارة فريق العمل والموظفين (صلاحية المدير العام)</h3>
+        <span class="badge" style="background:var(--primary); color:#000; font-weight:700;">${staffList.length} أعضاء</span>
+      </div>
+
+      <!-- Add Staff Form -->
+      <form onsubmit="handleAddStaff(event)" style="padding:18px 20px; background:var(--bg-surface); border-bottom:1px solid var(--border-color);">
+        <strong style="color:#fff; display:block; margin-bottom:12px; font-size:0.95rem;">➕ إضافة موظف جديد إلى النظام:</strong>
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:12px; margin-bottom:12px;">
+          <div>
+            <label class="form-label" style="font-size:0.8rem;">اسم الموظف الكامل *</label>
+            <input type="text" id="newStaffName" class="form-control" required placeholder="مثال: محمد السالم" style="padding:8px 10px; font-size:0.85rem;">
+          </div>
+          <div>
+            <label class="form-label" style="font-size:0.8rem;">اسم الدخول (Username) *</label>
+            <input type="text" id="newStaffUser" class="form-control" required placeholder="مثال: mohammed" style="padding:8px 10px; font-size:0.85rem;">
+          </div>
+          <div>
+            <label class="form-label" style="font-size:0.8rem;">البريد الإلكتروني</label>
+            <input type="email" id="newStaffEmail" class="form-control" placeholder="mohammed@alghazi.com" style="padding:8px 10px; font-size:0.85rem;">
+          </div>
+          <div>
+            <label class="form-label" style="font-size:0.8rem;">كلمة المرور *</label>
+            <input type="text" id="newStaffPass" class="form-control" required placeholder="كلمة المرور" style="padding:8px 10px; font-size:0.85rem;">
+          </div>
+          <div>
+            <label class="form-label" style="font-size:0.8rem;">رقم الجوال</label>
+            <input type="text" id="newStaffPhone" class="form-control" placeholder="+966 50 000 0000" style="padding:8px 10px; font-size:0.85rem;">
+          </div>
+          <div>
+            <label class="form-label" style="font-size:0.8rem;">الصلاحية / الدور *</label>
+            <select id="newStaffRole" class="form-control" style="padding:8px 10px; font-size:0.85rem;">
+              <option value="staff" selected>💼 موظف متجر (طلبات ومخزون)</option>
+              <option value="manager">👑 مدير مساعد (صلاحية كاملة)</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary" style="padding:8px 18px; font-size:0.875rem; font-weight:700;">
+          💾 حفظ وتعيين الموظف
+        </button>
+      </form>
+
+      <!-- Staff List Table -->
+      <div style="overflow-x:auto;">
+        <table class="admin-table">
+          <thead>
+            <tr><th>#</th><th>اسم الموظف</th><th>اسم الدخول / البريد</th><th>كلمة المرور</th><th>الصلاحية</th><th>الحالة</th><th>الإجراءات</th></tr>
+          </thead>
+          <tbody>${staffRows}</tbody>
+        </table>
+      </div>
+    </div>
+  ` : '';
+
+  // Orders Table Rows
+  const ordersRows = orders.map((o, idx) => `
+    <tr>
+      <td><strong style="color:var(--primary);">${o.order_number}</strong></td>
+      <td><strong>${o.customer_name}</strong><br><small style="color:var(--text-muted);">${o.shipping_city}</small></td>
+      <td><strong>$${o.grand_total.toFixed(2)}</strong></td>
+      <td><span class="status-badge status-${o.status}" id="badge-${idx}">${o.status.toUpperCase()}</span></td>
+      <td>
+        <select onchange="updateOrderStatus('${o.order_number}', this.value, ${idx})" class="form-control" style="padding:4px 8px; font-size:0.8rem; width:130px;">
+          <option value="pending" ${o.status==='pending'?'selected':''}>⏳ جديد</option>
+          <option value="processing" ${o.status==='processing'?'selected':''}>⚙️ قيد التجهيز</option>
+          <option value="shipped" ${o.status==='shipped'?'selected':''}>🚚 تم الشحن</option>
+          <option value="delivered" ${o.status==='delivered'?'selected':''}>✓ تم التسليم</option>
+        </select>
+      </td>
+      <td>
+        ${isMgr ? `<button onclick="deleteOrder('${o.order_number}')" class="btn-sm btn-danger-sm" title="حذف الطلب">🗑️</button>` : `<span style="font-size:0.75rem; color:var(--text-dim);">تحديث فقط</span>`}
+      </td>
+    </tr>
+  `).join('');
+
+  // Products Table Rows
+  const prodsRows = PRODUCTS_DATA.map(p => `
+    <tr>
+      <td><img src="assets/images/products/${p.main_image}" style="width:40px; height:40px; border-radius:4px; object-fit:contain; background:var(--bg-surface);"></td>
+      <td><strong>${p.name_ar}</strong><br><small style="color:var(--primary);">${p.brand}</small></td>
+      <td>$${p.price.toFixed(2)}</td>
+      <td><span class="status-badge status-delivered">${p.stock} قطعة</span></td>
+      <td>
+        ${isMgr ? `<button onclick="showToast('صلاحية تعديل السعر متاحة للمدير', 'info')" class="btn-sm btn-secondary-sm">✏️ تعديل</button>` : `<span style="font-size:0.75rem; color:var(--text-dim);">عرض فقط</span>`}
+      </td>
+    </tr>
+  `).join('');
+
+  root.innerHTML = `
+    ${roleNotice}
+
+    <div class="stats-grid">
+      ${revCard}
+      <div class="stat-card">
+        <div class="stat-icon" style="color:var(--secondary);">📦</div>
+        <div class="stat-info"><h3>${orders.length}</h3><p>إجمالي الطلبات</p></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon" style="color:#A855F7;">📱</div>
+        <div class="stat-info"><h3>${totalProds}</h3><p>المنتجات المتوفرة</p></div>
+      </div>
+      ${staffCard}
+    </div>
+
+    <!-- Password Management Section (Manager Only) -->
+    ${passwordSection}
+
+    <!-- Staff Management Section (Manager Only) -->
+    ${staffSection}
+
+    <!-- Orders Section -->
+    <div class="admin-card" style="margin-bottom:28px;">
+      <div class="admin-card-header">
+        <h3 class="admin-card-title">📦 إدارة ومتابعة الطلبات (تحديث الحالات فورياً)</h3>
+      </div>
+      <div style="overflow-x:auto;">
+        <table class="admin-table">
+          <thead><tr><th>رقم الطلب</th><th>العميل</th><th>الإجمالي</th><th>الحالة</th><th>تحديث الحالة</th><th>إجراء</th></tr></thead>
+          <tbody>${ordersRows}</tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Products Section -->
+    <div class="admin-card">
+      <div class="admin-card-header">
+        <h3 class="admin-card-title">📱 كتالوج المنتجات ومراقبة المخزون</h3>
+      </div>
+      <div style="overflow-x:auto;">
+        <table class="admin-table">
+          <thead><tr><th>الصورة</th><th>اسم المنتج</th><th>السعر</th><th>المخزون</th><th>الإجراء</th></tr></thead>
+          <tbody>${prodsRows}</tbody>
+        </table>
+      </div>
+    </div>
+  `;
+}
+
+function updateOrderStatus(orderNum, newStatus, idx) {
+  const orders = Orders.all();
+  const o = orders.find(item => item.order_number === orderNum);
+  if (o) {
+    o.status = newStatus;
+    localStorage.setItem('alghazi_orders', JSON.stringify(orders));
+    const badge = document.getElementById(`badge-${idx}`);
+    if (badge) {
+      badge.className = `status-badge status-${newStatus}`;
+      badge.textContent = newStatus.toUpperCase();
+    }
+    showToast(`تم تحديث حالة الطلب ${orderNum} إلى (${newStatus.toUpperCase()}) بنجاح!`, 'success');
+  }
+}
+
+function deleteOrder(orderNum) {
+  if (!confirm(`هل أنت متأكد من حذف الطلب ${orderNum} نهائياً؟`)) return;
+  let orders = Orders.all();
+  orders = orders.filter(o => o.order_number !== orderNum);
+  localStorage.setItem('alghazi_orders', JSON.stringify(orders));
+  showToast('تم حذف الطلب بنجاح', 'info');
+  renderAdmin();
+}
+
+document.addEventListener('DOMContentLoaded', renderAdmin);
+</script>
+  </div>
+</main>
+
+<!-- Mobile Bottom Navigation Bar (App Experience on phones) -->
+<nav class="mobile-bottom-nav">
+  <div class="mobile-bottom-nav-inner">
+    <a href="index.html" class="mobile-nav-link">
+      <span class="nav-icon">🏠</span>
+      <span>الرئيسية</span>
+    </a>
+    <a href="products.html" class="mobile-nav-link">
+      <span class="nav-icon">📱</span>
+      <span>المنتجات</span>
+    </a>
+    <a href="cart.html" class="mobile-nav-link">
+      <span class="nav-icon">🛒</span>
+      <span>السلة</span>
+      <span class="badge-count" id="cartBadgeMobile" style="display:none;">0</span>
+    </a>
+    <a href="order-tracking.html" class="mobile-nav-link">
+      <span class="nav-icon">📦</span>
+      <span>تتبع الطلب</span>
+    </a>
+    <a href="admin.html" class="mobile-nav-link" style="color:var(--primary);">
+      <span class="nav-icon">⚙️</span>
+      <span>الإدارة</span>
+    </a>
+  </div>
+</nav>
+
+<footer class="main-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="assets/images/logo.svg" alt="متجر الغزي فون" style="height: 42px; margin-bottom: 16px;">
+        <p>متجر الغزي فون (AL GHAZI PHONE) هو وجهتك الرائدة في عالم الهواتف الذكية والإلكترونيات الأصلية 100%. نحرص على تقديم أفضل المنتجات بأفضل الأسعار مع خدمات ما بعد البيع المتميزة والضمان الشامل.</p>
+        <div style="margin-top: 16px; display: flex; gap: 12px; font-size: 1.25rem;">
+          <span>𝕏</span> <span>📸</span> <span>🎵</span> <span>👻</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>روابط سريعة</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="products.html">جميع المنتجات</a></li>
+          <li><a href="products.html?cat=phones">الهواتف الذكية</a></li>
+          <li><a href="products.html?cat=headphones">السماعات</a></li>
+          <li><a href="products.html?cat=accessories">الإكسسوارات</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>خدمة العملاء والضمان</h4>
+        <ul class="footer-links">
+          <li><a href="order-tracking.html">تتبع شحنتك</a></li>
+          <li><a href="about.html#warranty">الضمان والصيانة</a></li>
+          <li><a href="about.html#returns">سياسة الاستبدال والاسترجاع</a></li>
+          <li><a href="admin.html">لوحة تحكم المدير والموظف</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>النشرة البريدية والتواصل</h4>
+        <p>اشترك للحصول على أحدث العروض والخصومات الحصرية.</p>
+        <div style="margin-top: 14px; display: flex; gap: 8px;">
+          <input type="email" placeholder="بريدك الإلكتروني..." style="flex:1; background:var(--bg-surface); border:1px solid var(--border-color); border-radius:var(--radius-sm); padding:10px 14px; color:#fff;">
+          <button onclick="showToast('شكراً لاشتراكك في النشرة!', 'success')" class="btn-primary" style="width:auto; padding:10px 18px; font-size:0.875rem;">اشتراك</button>
+        </div>
+        <div style="margin-top: 18px; font-size: 0.85rem; color: var(--text-muted); line-height: 1.6;">
+          <div>📍 الجمهورية اليمنية: صنعاء - عدن - حضرموت (توصيل لكافة المحافظات)</div>
+          <div>📞 +967 770 123 456 / +966 50 123 4567</div>
+          <div>✉️ support@alghazi.com</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>جميع الحقوق محفوظة © متجر الغزي فون - AL GHAZI PHONE 2026</div>
+      <div style="display:flex; align-items:center; gap:12px;">
+        <span>🔒 دفع آمن ومحمي:</span>
+        <span style="background:var(--bg-surface); padding:3px 8px; border-radius:4px;">MADA</span>
+        <span style="background:var(--bg-surface); padding:3px 8px; border-radius:4px;">VISA</span>
+        <span style="background:var(--bg-surface); padding:3px 8px; border-radius:4px;">Apple Pay</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/966501234567" class="floating-whatsapp" target="_blank" title="WhatsApp Support">💬</a>
+<script src="assets/js/main.js"></script>
+<script>
+// Sync mobile cart badge
+document.addEventListener('DOMContentLoaded', () => {
+  const mb = document.getElementById('cartBadgeMobile');
+  if (mb) {
+    const c = Cart.getCount();
+    mb.textContent = c;
+    mb.style.display = c > 0 ? 'flex' : 'none';
+  }
+});
+</script>
+</body>
+</html>
